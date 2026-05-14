@@ -1,0 +1,17 @@
+.detail__button {
+    padding: 14px 24px;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #10b981, #059669);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-right: 15px;
+}
+
+.detail__button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(16, 185, 129, 0.3);
+}
